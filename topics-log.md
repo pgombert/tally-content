@@ -51,3 +51,4 @@ token-expires: 2026-10-30
 2026-11-30 | Retirement Readiness | Sequence of Returns Risk: Why Your First Five Years of Retirement Matter Most (target query: "sequence of returns risk") | posts/sequence-of-returns-risk.md
 2026-12-07 — State taxes on retirement income (relocation and the Roth conversion interaction): Your Retirement Tax Rate Has Two Halves — and Most People Only Plan the Federal One
 2026-12-07 | Budgeting & Cash Flow | How to Find All Your Subscriptions (and Cancel the Ones You Forgot) — year-end subscription audit (target query: "how to find all my subscriptions") | posts/find-all-your-subscriptions.md
+2026-12-14 — Charitable giving tax rules — the 2026 0.5% AGI floor and bunching: The 0.5% Floor: Why Giving the Same Amount Every Year Now Costs You a Deduction
