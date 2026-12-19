@@ -68,7 +68,7 @@ Say the audit turns up $50 a month in dead subscriptions — well under the surv
 
 That's the real stake. Not the $12.99 line item — the decades of compounding the $12.99 quietly cancels.
 
-This is also why a subscription audit shouldn't be a once-ever event. The list regrows: new trials, new services, next year's price increases. The fix is making recurring charges visible by default. Tally does this automatically — it connects to your accounts, cards, and PayPal in one place, and its subscriptions report surfaces every recurring charge it finds, including the annual ones that only bill once a year. The audit that took 15 minutes by hand becomes a report you glance at. And because Tally also runs your lifetime financial forecast, you can see what redirecting that $133 a month actually does to your long-term plan — not as a hypothetical, but in your own numbers.
+This is also why a subscription audit shouldn't be a once-ever event. The list regrows: new trials, new services, next year's price increases. The fix is making recurring charges visible by default. Tally does this automatically — it connects to your bank accounts and cards in one place, and its subscriptions report surfaces the recurring charges it finds. (Annual ones bill too rarely to spot from a single year of history, so keep checking for those by hand.) The audit that took 15 minutes by hand becomes a report you glance at. And because Tally also runs your lifetime financial forecast, you can see what redirecting that $133 a month actually does to your long-term plan — not as a hypothetical, but in your own numbers.
 
 Run the audit this month. Set next year's budget without the dead weight.
 
