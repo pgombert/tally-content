@@ -53,3 +53,4 @@ token-expires: 2026-10-30
 2026-12-07 | Budgeting & Cash Flow | How to Find All Your Subscriptions (and Cancel the Ones You Forgot) — year-end subscription audit (target query: "how to find all my subscriptions") | posts/find-all-your-subscriptions.md
 2026-12-14 — Charitable giving tax rules — the 2026 0.5% AGI floor and bunching: The 0.5% Floor: Why Giving the Same Amount Every Year Now Costs You a Deduction
 2026-12-14 | Product/Comparison | Quicken Alternatives in 2027: A Guide for Longtime Users Ready to Switch (target query: "quicken alternative") | posts/quicken-alternatives-2027.md
+2026-12-21 — 401(k) contribution pacing and the per-paycheck employer match (January 1 reset): The January 1 Mistake: How Maxing Out Your 401(k) Early Can Cost You the Match
