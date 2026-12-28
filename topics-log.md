@@ -55,3 +55,4 @@ token-expires: 2026-10-30
 2026-12-14 | Product/Comparison | Quicken Alternatives in 2027: A Guide for Longtime Users Ready to Switch (target query: "quicken alternative") | posts/quicken-alternatives-2027.md
 2026-12-21 — 401(k) contribution pacing and the per-paycheck employer match (January 1 reset): The January 1 Mistake: How Maxing Out Your 401(k) Early Can Cost You the Match
 2026-12-21 | Tax Modeling | How to Avoid IRMAA in 2027: The Medicare Surcharge That Turns on One Dollar (target query: "how to avoid IRMAA") | posts/how-to-avoid-irmaa-2027.md
+2026-12-28 — ACA premium tax credit cliff for early retirees (400% FPL + no repayment cap): The 400% Cliff: Why One Dollar of Income Can Cost an Early Retiree a Year of Health Insurance Subsidies
